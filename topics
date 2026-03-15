@@ -1,0 +1,121 @@
+The Microsoft Azure AI 102 Certification (Designing and Implementing an Azure AI Solution) focuses on building AI solutions using Azure Cognitive Services, Azure AI services, and integrating them into applications. Below are the most important topics that usually appear in the exam. 📘
+________________________________________
+1. Azure AI Services Overview
+•	What Azure AI Services (formerly Cognitive Services) are
+•	Creating and managing Azure AI resources
+•	Authentication methods:
+o	API Keys
+o	Azure AD
+o	Managed identities
+•	Endpoints and pricing tiers
+________________________________________
+2. Computer Vision
+Work with image and video analysis.
+Important concepts:
+•	Image Analysis
+•	Object detection
+•	OCR (Optical Character Recognition)
+•	Image captioning
+Key services:
+•	Azure AI Vision
+•	Azure AI Face
+•	Azure AI Custom Vision
+Focus on:
+•	Detect faces and attributes
+•	Train custom image classification models
+•	Analyze images using REST API or SDK
+________________________________________
+3. Natural Language Processing (NLP)
+Working with text data.
+Key service:
+•	Azure AI Language
+Important features:
+•	Sentiment analysis
+•	Key phrase extraction
+•	Named Entity Recognition (NER)
+•	Language detection
+•	Summarization
+Also learn:
+•	Custom text classification
+•	Custom Named Entity Recognition
+________________________________________
+4. Azure AI Speech
+Speech processing capabilities.
+Service:
+•	Azure AI Speech
+Topics:
+•	Speech-to-text
+•	Text-to-speech
+•	Speech translation
+•	Custom speech models
+•	Speech SDK usage
+________________________________________
+5. Azure AI Translator
+Language translation.
+Service:
+•	Azure AI Translator
+Important:
+•	Real-time translation
+•	Language detection
+•	Transliteration
+•	Custom Translator
+________________________________________
+6. Document Intelligence (Form Recognizer)
+Extract data from documents.
+Service:
+•	Azure AI Document Intelligence (formerly Form Recognizer)
+Focus areas:
+•	Prebuilt models (invoice, receipt, ID)
+•	Custom models
+•	Layout extraction
+•	Training datasets
+________________________________________
+7. Azure OpenAI
+Generative AI integration.
+Service:
+•	Azure OpenAI Service
+Topics:
+•	Prompt engineering
+•	Chat completions
+•	Embeddings
+•	Content filtering
+•	RAG (Retrieval Augmented Generation)
+________________________________________
+8. Knowledge Mining
+Extract knowledge from large datasets.
+Service:
+•	Azure AI Search
+Important topics:
+•	Index creation
+•	Indexers
+•	Skillsets
+•	Cognitive search pipeline
+•	Enrichment
+________________________________________
+9. Bots and Conversational AI
+Building chatbots.
+Tools:
+•	Azure Bot Service
+•	Azure AI Language Understanding (LUIS) (legacy but still referenced)
+Focus on:
+•	Dialog design
+•	Integrating language understanding
+•	Deploying bots
+________________________________________
+10. Responsible AI
+Microsoft emphasizes this in the exam.
+Concepts:
+•	Fairness
+•	Reliability
+•	Privacy and security
+•	Transparency
+•	Accountability
+________________________________________
+✅ Most Exam-Important Services (High Weightage)
+1.	Azure AI Language
+2.	Azure AI Vision
+3.	Azure AI Document Intelligence
+4.	Azure AI Speech
+5.	Azure AI Search
+6.	Azure OpenAI Service
+
